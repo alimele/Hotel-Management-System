@@ -1,0 +1,8 @@
+﻿  Customer.cpp
+  Hotel.cpp
+C:\Users\alime\OneDrive\Desktop\project\Hotel.cpp(150,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  project.cpp
+  Room.cpp
+  Generating Code...
+  LINK : C:\Users\alime\OneDrive\Desktop\project\x64\Debug\project.exe not found or not built by the last incremental link; performing full link
+  project.vcxproj -> C:\Users\alime\OneDrive\Desktop\project\x64\Debug\project.exe
